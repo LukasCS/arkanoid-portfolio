@@ -20,3 +20,7 @@ Play it live: [lukascs.github.io/arkanoid-portfolio](https://lukascs.github.io/a
 2. Open `index.html` in any modern browser.
 
 Built for fun and front-end practice. Contributions welcome! 🚀
+
+## Screenshots
+
+![The live page, screenshot 1](shots/page-1.png)
