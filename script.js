@@ -22,7 +22,8 @@ for (let c = 0; c < brickColumnCount; c++) {
 }
 
 document.addEventListener('mousemove', e => {
-  const relX = e.clientX - canvas.offsetLeft;
+  // page position to game position: the canvas can be shown smaller than its 480 game pixels
+  const relX = (e.clientX - canvas.getBoundingClientRect().left - canvas.clientLeft) * canvas.width / canvas.clientWidth;
   if (relX > paddleWidth/2 && relX < canvas.width - paddleWidth/2) {
     paddleX = relX - paddleWidth/2;
   }

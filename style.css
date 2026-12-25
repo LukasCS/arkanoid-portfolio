@@ -7,5 +7,8 @@ h1 { margin-bottom: 10px; }
 canvas {
   border: 4px solid #4a7; display: block; margin: 0 auto;
   image-rendering: pixelated; background: #000;
+  max-width: calc(100% - 8px); height: auto; /* 8px: the border on both sides */
 }
 p { margin-top: 10px; font-size: 0.9em; }
+/* below 528px the canvas is shown smaller than 480px: smooth scaling keeps the text readable */
+@media (max-width: 527px) { canvas { image-rendering: auto; } }
